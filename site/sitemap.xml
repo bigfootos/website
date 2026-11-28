@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bigfoot.sektor64.net/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/home.png</image:loc>
       <image:title>Bigfoot OS 10-foot television home screen</image:title>
@@ -17,7 +17,7 @@
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/store.png</image:loc>
       <image:title>Bigfoot OS 10-foot Flatpak television app store</image:title>
-      <image:caption>Curated 10-foot television app store for installing Kodi, Jellyfin, ARTE.tv, VacuumTube, and Plex HTPC in one click.</image:caption>
+      <image:caption>Curated 10-foot television app store for installing Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC in one click.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/settings.png</image:loc>

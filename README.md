@@ -1,10 +1,10 @@
 # Bigfoot Website (`bigfoot/website`)
 
-The official website of **Bigfoot OS**. A dependency-free static site (plain HTML, CSS and progressive-enhancement JavaScript) deployed with **GitLab Pages** (`https://bigfoot.pages.sector64.net/website/`).
+The official website of **Bigfoot OS** — a dependency-free static site deployed on **GitLab Pages** (`https://bigfoot.pages.sector64.net/website/`).
 
 ![Bigfoot OS — Open-Source Linux Smart TV Operating System](site/assets/img/social-preview.png)
 
-It follows the [Bigfoot design system](https://git.sektor64.net/bigfoot/design-guidelines) (OLED obsidian `#06070a` palette, soft-white pill actions, hairline surfaces), uses system fonts and makes no third-party requests.
+Built to the [Bigfoot design system](https://git.sektor64.net/bigfoot/design-guidelines) using system fonts and zero third-party network requests.
 
 ## Quick Start (Local Preview)
 
@@ -18,7 +18,7 @@ python3 -m http.server --directory site 8000   # http://localhost:8000
 
 | Document | Scope |
 | :--- | :--- |
-| [`docs/architecture-and-deployment.md`](docs/architecture-and-deployment.md) | Repository layout, relative URL rules (`check-site.py`), and GitLab Pages deployment configuration. |
+| [`docs/architecture-and-deployment.md`](docs/architecture-and-deployment.md) | Repository layout, asset synchronization, validation rules, and GitLab Pages deployment configuration. |
 
 ## License
 

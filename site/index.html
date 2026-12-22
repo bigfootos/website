@@ -100,6 +100,7 @@
             "One-click Flatpak TV app store with Mediathek-Kino, Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC",
             "Hardware-accelerated 4K HEVC and AV1 video decoding on AMD and Intel graphics",
             "Adaptive surround-to-stereo downmix DSP and HDMI audio passthrough",
+            "Built-in Tailscale private network with phone QR sign-in, MagicDNS, Tailscale SSH, and exit node routing",
             "Atomic Fedora bootc system updates with instant rollback",
             "Zero ads, zero telemetry, and no user account required"
           ],
@@ -124,6 +125,13 @@
               "width": 1920,
               "height": 1080,
               "caption": "Bigfoot OS television sound settings and adaptive downmix presets"
+            },
+            {
+              "@type": "ImageObject",
+              "url": "https://bigfoot.sektor64.net/assets/img/tailscale.png",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Bigfoot OS built-in Tailscale private network, MagicDNS, Tailscale SSH, and exit node settings"
             },
             {
               "@type": "ImageObject",
@@ -229,6 +237,14 @@
                 </picture>
                 <figcaption class="sr-only">Switch audio outputs, tune surround-to-stereo downmix presets, and pair remotes.</figcaption>
               </figure>
+              <figure class="slide" id="slide-tailscale" data-slide>
+                <picture>
+                  <source srcset="assets/img/tailscale.webp" type="image/webp">
+                  <img src="assets/img/tailscale.png" width="1920" height="1080" decoding="async"
+                    alt="Bigfoot OS Tailscale settings showing connected private network status, MagicDNS, Tailscale SSH, and exit node routing">
+                </picture>
+                <figcaption class="sr-only">Connect your TV to your private Tailscale network with phone QR sign-in, MagicDNS, Tailscale SSH, and exit node routing.</figcaption>
+              </figure>
               <figure class="slide" id="slide-pairing" data-slide>
                 <picture>
                   <source srcset="assets/img/auto-pairing.webp" type="image/webp">
@@ -248,7 +264,8 @@
               <a class="slider-dot is-active" href="#slide-home" data-slider-dot="0" aria-current="true">Home screen</a>
               <a class="slider-dot" href="#slide-store" data-slider-dot="1">App Store</a>
               <a class="slider-dot" href="#slide-settings" data-slider-dot="2">Settings</a>
-              <a class="slider-dot" href="#slide-pairing" data-slider-dot="3">Remote pairing</a>
+              <a class="slider-dot" href="#slide-tailscale" data-slider-dot="3">Tailscale</a>
+              <a class="slider-dot" href="#slide-pairing" data-slider-dot="4">Remote pairing</a>
             </div>
             <button type="button" class="slider-arrow" data-slider-next aria-label="Next screenshot" hidden>
               <span aria-hidden="true">›</span>

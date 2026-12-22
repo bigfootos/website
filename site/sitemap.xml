@@ -20,6 +20,11 @@
       <image:caption>Couch television sound settings showing HDMI and Bluetooth outputs alongside Cinema, Balanced, and Night sound processing presets.</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://bigfoot.sektor64.net/assets/img/tailscale.png</image:loc>
+      <image:title>Bigfoot OS built-in Tailscale private network settings</image:title>
+      <image:caption>Built-in 10-foot Tailscale private network settings with MagicDNS, Tailscale SSH, and exit node routing.</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/auto-pairing.png</image:loc>
       <image:title>Bigfoot OS automatic Bluetooth TV remote pairing</image:title>
       <image:caption>First-run setup automatically discovering and pairing a Bluetooth TV remote with zero button presses.</image:caption>

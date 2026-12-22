@@ -113,20 +113,6 @@
             },
             {
               "@type": "ImageObject",
-              "url": "https://bigfoot.sektor64.net/assets/img/mediathek-kino.png",
-              "width": 1920,
-              "height": 1080,
-              "caption": "Mediathek-Kino 10-foot public broadcaster cinema application running on Bigfoot OS"
-            },
-            {
-              "@type": "ImageObject",
-              "url": "https://bigfoot.sektor64.net/assets/img/arte-tv.png",
-              "width": 1920,
-              "height": 1080,
-              "caption": "ARTE.tv 10-foot television streaming application running on Bigfoot OS"
-            },
-            {
-              "@type": "ImageObject",
               "url": "https://bigfoot.sektor64.net/assets/img/store.png",
               "width": 1920,
               "height": 1080,
@@ -148,17 +134,24 @@
             },
             {
               "@type": "ImageObject",
-              "url": "https://bigfoot.sektor64.net/assets/img/language.png",
+              "url": "https://bigfoot.sektor64.net/assets/img/mediathek-kino.png",
               "width": 1920,
               "height": 1080,
-              "caption": "Display language selection during first-run setup"
+              "caption": "Mediathek-Kino 10-foot public broadcaster cinema application running on Bigfoot OS"
             },
             {
               "@type": "ImageObject",
-              "url": "https://bigfoot.sektor64.net/assets/img/sound.png",
+              "url": "https://bigfoot.sektor64.net/assets/img/arte-tv.png",
               "width": 1920,
               "height": 1080,
-              "caption": "HDMI eARC, Optical S/PDIF, and analog audio output selection"
+              "caption": "ARTE.tv 10-foot television streaming application running on Bigfoot OS"
+            },
+            {
+              "@type": "ImageObject",
+              "url": "https://bigfoot.sektor64.net/assets/img/tidal.png",
+              "width": 1920,
+              "height": 1080,
+              "caption": "TIDAL 10-foot HiRes FLAC music application running on Bigfoot OS"
             }
           ],
           "offers": {
@@ -186,6 +179,7 @@
         <span>Bigfoot <em>OS</em></span>
       </a>
       <nav aria-label="Primary">
+        <a href="#apps">Apps</a>
         <a href="#features">Features</a>
         <a href="#concept">Concept</a>
         <a href="#install">Install</a>
@@ -219,22 +213,6 @@
                 </picture>
                 <figcaption class="sr-only">Boots straight into a 10-foot Wayland TV home screen—no desktop, no login, no ads.</figcaption>
               </figure>
-              <figure class="slide" id="slide-mediathek" data-slide>
-                <picture>
-                  <source srcset="assets/img/mediathek-kino.webp" type="image/webp">
-                  <img src="assets/img/mediathek-kino.png" width="1920" height="1080" decoding="async"
-                    alt="Mediathek-Kino 10-foot cinema app on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings">
-                </picture>
-                <figcaption class="sr-only">Browse and stream curated public broadcaster feature films in Mediathek-Kino.</figcaption>
-              </figure>
-              <figure class="slide" id="slide-arte" data-slide>
-                <picture>
-                  <source srcset="assets/img/arte-tv.webp" type="image/webp">
-                  <img src="assets/img/arte-tv.png" width="1920" height="1080" decoding="async"
-                    alt="ARTE.tv 10-foot television streaming app on Bigfoot OS showing live broadcast and video catalogue">
-                </picture>
-                <figcaption class="sr-only">Stream live television, documentaries, and cinema in native 10-foot TV apps.</figcaption>
-              </figure>
               <figure class="slide" id="slide-store" data-slide>
                 <picture>
                   <source srcset="assets/img/store.webp" type="image/webp">
@@ -259,22 +237,6 @@
                 </picture>
                 <figcaption class="sr-only">Remotes pair themselves—first-run setup connects Bluetooth TV remotes automatically.</figcaption>
               </figure>
-              <figure class="slide" id="slide-language" data-slide>
-                <picture>
-                  <source srcset="assets/img/language.webp" type="image/webp">
-                  <img src="assets/img/language.png" width="1920" height="1080" decoding="async"
-                    alt="Choosing a display language during Bigfoot OS first-run setup">
-                </picture>
-                <figcaption class="sr-only">Pick your display language across Bigfoot OS and installed television apps.</figcaption>
-              </figure>
-              <figure class="slide" id="slide-sound" data-slide>
-                <picture>
-                  <source srcset="assets/img/sound.webp" type="image/webp">
-                  <img src="assets/img/sound.png" width="1920" height="1080" decoding="async"
-                    alt="Selecting HDMI eARC or S/PDIF audio output during Bigfoot OS first-run setup">
-                </picture>
-                <figcaption class="sr-only">Choose where the sound plays—HDMI eARC, Optical S/PDIF, or analog output at 100%.</figcaption>
-              </figure>
             </div>
           </div>
           <p class="slider-caption" data-slider-caption>Boots straight into a 10-foot Wayland TV home screen—no desktop, no login, no ads.</p>
@@ -284,15 +246,63 @@
             </button>
             <div class="slider-dots" role="group" aria-label="Choose screenshot">
               <a class="slider-dot is-active" href="#slide-home" data-slider-dot="0" aria-current="true">Home screen</a>
-              <a class="slider-dot" href="#slide-mediathek" data-slider-dot="1">Mediathek-Kino</a>
-              <a class="slider-dot" href="#slide-arte" data-slider-dot="2">ARTE.tv</a>
-              <a class="slider-dot" href="#slide-store" data-slider-dot="3">App Store</a>
-              <a class="slider-dot" href="#slide-settings" data-slider-dot="4">Settings</a>
-              <a class="slider-dot" href="#slide-pairing" data-slider-dot="5">Remote pairing</a>
-              <a class="slider-dot" href="#slide-language" data-slider-dot="6">Language</a>
-              <a class="slider-dot" href="#slide-sound" data-slider-dot="7">Sound</a>
+              <a class="slider-dot" href="#slide-store" data-slider-dot="1">App Store</a>
+              <a class="slider-dot" href="#slide-settings" data-slider-dot="2">Settings</a>
+              <a class="slider-dot" href="#slide-pairing" data-slider-dot="3">Remote pairing</a>
             </div>
             <button type="button" class="slider-arrow" data-slider-next aria-label="Next screenshot" hidden>
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="apps" aria-labelledby="apps-title">
+      <div class="wrap">
+        <p class="eyebrow">First-party TV apps</p>
+        <h2 id="apps-title">Built natively for Bigfoot OS.</h2>
+        <p class="sub">Open-source Qt 6 Wayland television apps authored specifically for a five-button remote—hardware video decoding, untouched PipeWire audio, and zero tracking.</p>
+        <div class="hero-slider apps-slider" data-slider role="region" aria-label="First-party Bigfoot OS applications">
+          <div class="hero-shot">
+            <div class="slider-track" data-slider-track tabindex="0" role="group" aria-label="Application slides">
+              <figure class="slide" id="slide-app-mediathek" data-slide>
+                <picture>
+                  <source srcset="assets/img/mediathek-kino.webp" type="image/webp">
+                  <img src="assets/img/mediathek-kino.png" width="1920" height="1080" loading="lazy" decoding="async"
+                    alt="Mediathek-Kino 10-foot cinema app on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings">
+                </picture>
+                <figcaption class="sr-only">Mediathek-Kino — Curated feature films from ARD, ZDF, 3sat, ARTE, SWR, SRF, and ORF with IMDb ratings and direct playback.</figcaption>
+              </figure>
+              <figure class="slide" id="slide-app-arte" data-slide>
+                <picture>
+                  <source srcset="assets/img/arte-tv.webp" type="image/webp">
+                  <img src="assets/img/arte-tv.png" width="1920" height="1080" loading="lazy" decoding="async"
+                    alt="ARTE.tv 10-foot television streaming app on Bigfoot OS showing live broadcast and video catalogue">
+                </picture>
+                <figcaption class="sr-only">ARTE.tv — European cinema, documentaries, concerts, and live television with automatic audio and subtitle language matching.</figcaption>
+              </figure>
+              <figure class="slide" id="slide-app-tidal" data-slide>
+                <picture>
+                  <source srcset="assets/img/tidal.webp" type="image/webp">
+                  <img src="assets/img/tidal.png" width="1920" height="1080" loading="lazy" decoding="async"
+                    alt="TIDAL 10-foot music streaming app on Bigfoot OS showing lossless HiRes FLAC playback and playlists">
+                </picture>
+                <figcaption class="sr-only">TIDAL — Studio-master HiRes FLAC music streaming up to 24-bit / 192 kHz with time-synced karaoke lyrics.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p class="slider-caption" data-slider-caption>Mediathek-Kino — Curated feature films from ARD, ZDF, 3sat, ARTE, SWR, SRF, and ORF with IMDb ratings and direct playback.</p>
+          <div class="slider-bar" role="group" aria-label="App slide controls">
+            <button type="button" class="slider-arrow" data-slider-prev aria-label="Previous app screenshot" hidden>
+              <span aria-hidden="true">‹</span>
+            </button>
+            <div class="slider-dots" role="group" aria-label="Choose app">
+              <a class="slider-dot is-active" href="#slide-app-mediathek" data-slider-dot="0" aria-current="true">Mediathek-Kino</a>
+              <a class="slider-dot" href="#slide-app-arte" data-slider-dot="1">ARTE.tv</a>
+              <a class="slider-dot" href="#slide-app-tidal" data-slider-dot="2">TIDAL</a>
+            </div>
+            <button type="button" class="slider-arrow" data-slider-next aria-label="Next app screenshot" hidden>
               <span aria-hidden="true">›</span>
             </button>
           </div>

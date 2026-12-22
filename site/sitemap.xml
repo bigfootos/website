@@ -10,19 +10,9 @@
       <image:caption>Bigfoot OS 10-foot Wayland television home screen showing Jellyfin, Kodi, Arte, VacuumTube, and Plex HTPC.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://bigfoot.sektor64.net/assets/img/mediathek-kino.png</image:loc>
-      <image:title>Mediathek-Kino 10-foot cinema app on Bigfoot OS</image:title>
-      <image:caption>Mediathek-Kino 10-foot cinema application on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://bigfoot.sektor64.net/assets/img/arte-tv.png</image:loc>
-      <image:title>ARTE.tv 10-foot television app on Bigfoot OS</image:title>
-      <image:caption>ARTE.tv 10-foot television streaming application on Bigfoot OS showing live broadcast and video catalogue.</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/store.png</image:loc>
       <image:title>Bigfoot OS 10-foot Flatpak television app store</image:title>
-      <image:caption>Curated 10-foot television app store for installing Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC in one click.</image:caption>
+      <image:caption>Curated 10-foot television app store featuring Mediathek-Kino alongside Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/settings.png</image:loc>
@@ -35,14 +25,19 @@
       <image:caption>First-run setup automatically discovering and pairing a Bluetooth TV remote with zero button presses.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://bigfoot.sektor64.net/assets/img/language.png</image:loc>
-      <image:title>Bigfoot OS display language selection</image:title>
-      <image:caption>Choosing the system and TV app display language during first-run setup.</image:caption>
+      <image:loc>https://bigfoot.sektor64.net/assets/img/mediathek-kino.png</image:loc>
+      <image:title>Mediathek-Kino 10-foot cinema app on Bigfoot OS</image:title>
+      <image:caption>Mediathek-Kino 10-foot cinema application on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://bigfoot.sektor64.net/assets/img/sound.png</image:loc>
-      <image:title>Bigfoot OS HDMI and audio output selection</image:title>
-      <image:caption>Selecting HDMI eARC, Optical S/PDIF, or analog audio output during first-run setup.</image:caption>
+      <image:loc>https://bigfoot.sektor64.net/assets/img/arte-tv.png</image:loc>
+      <image:title>ARTE.tv 10-foot television app on Bigfoot OS</image:title>
+      <image:caption>ARTE.tv 10-foot television streaming application on Bigfoot OS showing live broadcast and video catalogue.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bigfoot.sektor64.net/assets/img/tidal.png</image:loc>
+      <image:title>TIDAL 10-foot HiRes FLAC music app on Bigfoot OS</image:title>
+      <image:caption>TIDAL 10-foot music streaming application on Bigfoot OS showing lossless HiRes FLAC playback and playlists.</image:caption>
     </image:image>
   </url>
 </urlset>

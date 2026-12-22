@@ -6,13 +6,13 @@
     <lastmod>2026-12-22</lastmod>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/home.png</image:loc>
-      <image:title>Bigfoot OS 10-foot television home screen</image:title>
-      <image:caption>Bigfoot OS 10-foot Wayland television home screen showing Jellyfin, Kodi, Arte, VacuumTube, and Plex HTPC.</image:caption>
+      <image:title>Bigfoot OS television home screen</image:title>
+      <image:caption>Bigfoot OS Wayland television home screen showing Jellyfin, Kodi, Arte, VacuumTube, and Plex HTPC.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/store.png</image:loc>
-      <image:title>Bigfoot OS 10-foot Flatpak television app store</image:title>
-      <image:caption>Curated 10-foot television app store featuring Mediathek-Kino alongside Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC.</image:caption>
+      <image:title>Bigfoot OS Flatpak television app store</image:title>
+      <image:caption>Curated television app store featuring Mediathek-Kino alongside Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/settings.png</image:loc>
@@ -22,7 +22,7 @@
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/tailscale.png</image:loc>
       <image:title>Bigfoot OS built-in Tailscale private network settings</image:title>
-      <image:caption>Built-in 10-foot Tailscale private network settings with MagicDNS, Tailscale SSH, and exit node routing.</image:caption>
+      <image:caption>Built-in Tailscale private network settings with MagicDNS, Tailscale SSH, and exit node routing.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/auto-pairing.png</image:loc>
@@ -31,18 +31,18 @@
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/mediathek-kino.png</image:loc>
-      <image:title>Mediathek-Kino 10-foot cinema app on Bigfoot OS</image:title>
-      <image:caption>Mediathek-Kino 10-foot cinema application on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings.</image:caption>
+      <image:title>Mediathek-Kino cinema app on Bigfoot OS</image:title>
+      <image:caption>Mediathek-Kino cinema application on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/arte-tv.png</image:loc>
-      <image:title>ARTE.tv 10-foot television app on Bigfoot OS</image:title>
-      <image:caption>ARTE.tv 10-foot television streaming application on Bigfoot OS showing live broadcast and video catalogue.</image:caption>
+      <image:title>ARTE.tv television app on Bigfoot OS</image:title>
+      <image:caption>ARTE.tv television streaming application on Bigfoot OS showing live broadcast and video catalogue.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://bigfoot.sektor64.net/assets/img/tidal.png</image:loc>
-      <image:title>TIDAL 10-foot HiRes FLAC music app on Bigfoot OS</image:title>
-      <image:caption>TIDAL 10-foot music streaming application on Bigfoot OS showing lossless HiRes FLAC playback and playlists.</image:caption>
+      <image:title>TIDAL HiRes FLAC music app on Bigfoot OS</image:title>
+      <image:caption>TIDAL music streaming application on Bigfoot OS showing lossless HiRes FLAC playback and playlists.</image:caption>
     </image:image>
   </url>
 </urlset>

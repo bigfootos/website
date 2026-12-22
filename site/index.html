@@ -7,7 +7,7 @@
   <title>Bigfoot OS — Open-Source Linux Smart TV Operating System</title>
   <link rel="canonical" href="https://bigfoot.sektor64.net/">
   <meta name="description"
-    content="Free, telemetry-free Linux smart TV OS and Google TV alternative for mini-PCs. Run Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube and Plex with your TV remote—no ads or accounts.">
+    content="Free, telemetry-free Linux smart TV OS and Google TV alternative for mini-PCs. Run Kodi, Jellyfin, Mediathek-Kino, ARTE.tv, TIDAL, VacuumTube and Plex with your TV remote—no ads or accounts.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="application-name" content="Bigfoot OS">
   <meta name="apple-mobile-web-app-title" content="Bigfoot OS">
@@ -97,7 +97,7 @@
           "featureList": [
             "10-foot Wayland television launcher with D-pad remote navigation",
             "HDMI-CEC and automatic Bluetooth remote pairing with IR volume and power programming",
-            "One-click Flatpak TV app store with Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC",
+            "One-click Flatpak TV app store with Mediathek-Kino, Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC",
             "Hardware-accelerated 4K HEVC and AV1 video decoding on AMD and Intel graphics",
             "Adaptive surround-to-stereo downmix DSP and HDMI audio passthrough",
             "Atomic Fedora bootc system updates with instant rollback",
@@ -110,6 +110,13 @@
               "width": 1920,
               "height": 1080,
               "caption": "Bigfoot OS 10-foot Wayland television home screen"
+            },
+            {
+              "@type": "ImageObject",
+              "url": "https://bigfoot.sektor64.net/assets/img/mediathek-kino.png",
+              "width": 1920,
+              "height": 1080,
+              "caption": "Mediathek-Kino 10-foot public broadcaster cinema application running on Bigfoot OS"
             },
             {
               "@type": "ImageObject",
@@ -212,6 +219,14 @@
                 </picture>
                 <figcaption class="sr-only">Boots straight into a 10-foot Wayland TV home screen—no desktop, no login, no ads.</figcaption>
               </figure>
+              <figure class="slide" id="slide-mediathek" data-slide>
+                <picture>
+                  <source srcset="assets/img/mediathek-kino.webp" type="image/webp">
+                  <img src="assets/img/mediathek-kino.png" width="1920" height="1080" decoding="async"
+                    alt="Mediathek-Kino 10-foot cinema app on Bigfoot OS showing curated public broadcaster feature films with IMDb ratings">
+                </picture>
+                <figcaption class="sr-only">Browse and stream curated public broadcaster feature films in Mediathek-Kino.</figcaption>
+              </figure>
               <figure class="slide" id="slide-arte" data-slide>
                 <picture>
                   <source srcset="assets/img/arte-tv.webp" type="image/webp">
@@ -224,9 +239,9 @@
                 <picture>
                   <source srcset="assets/img/store.webp" type="image/webp">
                   <img src="assets/img/store.png" width="1920" height="1080" decoding="async"
-                    alt="Bigfoot OS 10-foot app store showing Arte, TIDAL, Kodi, Jellyfin, VacuumTube, and Plex HTPC">
+                    alt="Bigfoot OS 10-foot app store featuring Mediathek-Kino alongside Arte, TIDAL, Kodi, Jellyfin, and VacuumTube">
                 </picture>
-                <figcaption class="sr-only">Install Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC in one click.</figcaption>
+                <figcaption class="sr-only">Install Mediathek-Kino, Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube, and Plex HTPC in one click.</figcaption>
               </figure>
               <figure class="slide" id="slide-settings" data-slide>
                 <picture>
@@ -269,12 +284,13 @@
             </button>
             <div class="slider-dots" role="group" aria-label="Choose screenshot">
               <a class="slider-dot is-active" href="#slide-home" data-slider-dot="0" aria-current="true">Home screen</a>
-              <a class="slider-dot" href="#slide-arte" data-slider-dot="1">ARTE.tv</a>
-              <a class="slider-dot" href="#slide-store" data-slider-dot="2">App Store</a>
-              <a class="slider-dot" href="#slide-settings" data-slider-dot="3">Settings</a>
-              <a class="slider-dot" href="#slide-pairing" data-slider-dot="4">Remote pairing</a>
-              <a class="slider-dot" href="#slide-language" data-slider-dot="5">Language</a>
-              <a class="slider-dot" href="#slide-sound" data-slider-dot="6">Sound</a>
+              <a class="slider-dot" href="#slide-mediathek" data-slider-dot="1">Mediathek-Kino</a>
+              <a class="slider-dot" href="#slide-arte" data-slider-dot="2">ARTE.tv</a>
+              <a class="slider-dot" href="#slide-store" data-slider-dot="3">App Store</a>
+              <a class="slider-dot" href="#slide-settings" data-slider-dot="4">Settings</a>
+              <a class="slider-dot" href="#slide-pairing" data-slider-dot="5">Remote pairing</a>
+              <a class="slider-dot" href="#slide-language" data-slider-dot="6">Language</a>
+              <a class="slider-dot" href="#slide-sound" data-slider-dot="7">Sound</a>
             </div>
             <button type="button" class="slider-arrow" data-slider-next aria-label="Next screenshot" hidden>
               <span aria-hidden="true">›</span>
@@ -296,7 +312,7 @@
           </li>
           <li class="card">
             <h3>App Store</h3>
-            <p>Install Flatpak apps like Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube and Plex HTPC
+            <p>Install Flatpak apps like Mediathek-Kino, Kodi, Jellyfin, ARTE.tv, TIDAL, VacuumTube and Plex HTPC
               in 1 click from the home screen.</p>
           </li>
           <li class="card">
@@ -358,8 +374,23 @@
             </div>
           </li>
         </ol>
-        <p class="note">The system only checks the Bigfoot system repository and Flathub for updates. The Bigfoot
-          repository learns nothing about you from this check.</p>
+        <aside class="note" aria-labelledby="note-kicker">
+          <span class="note-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.75L19 5.75V11.5c0 4.7-3.2 8.3-7 9.75-3.8-1.45-7-5.05-7-9.75V5.75L12 2.75z" />
+              <path d="M9.25 12.25l2 2 3.75-4" />
+            </svg>
+          </span>
+          <div class="note-body">
+            <p class="note-kicker" id="note-kicker">Network transparency</p>
+            <p class="note-text"><strong>Updates without tracking.</strong> For system and app updates, Bigfoot OS only
+              connects to the Bigfoot repositories, Flathub, and a <a
+                href="https://git.sektor64.net/bigfoot/oci-bt-mirror" rel="noopener">private peer-to-peer BitTorrent
+                swarm</a> for signed OS layers. Update checks to Bigfoot send no account, no device ID, and no
+              telemetry—nothing about who you are or what you watch.</p>
+          </div>
+        </aside>
       </div>
     </section>
 
@@ -492,6 +523,8 @@
                 tracker for peer-to-peer updates</span></a></li>
           <li><a href="https://git.sektor64.net/bigfoot/akmods" rel="noopener"><strong>akmods</strong><span>Pre-built
                 kernel modules</span></a></li>
+          <li><a href="https://git.sektor64.net/bigfoot/apps/mediathek-kino"
+              rel="noopener"><strong>apps/mediathek-kino</strong><span>10-foot Mediathek-Kino cinema app</span></a></li>
           <li><a href="https://git.sektor64.net/bigfoot/apps/arte-tv"
               rel="noopener"><strong>apps/arte-tv</strong><span>10-foot ARTE.tv streaming app</span></a></li>
           <li><a href="https://git.sektor64.net/bigfoot/apps/tidal"

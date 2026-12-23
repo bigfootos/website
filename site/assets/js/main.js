@@ -12,7 +12,66 @@
     if (!track || slides.length < 2) return;
 
     var current = 0;
-    var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var scrollTarget = null;
+    var scrollSettleTimer = null;
+    var captionItems = [];
+
+    if (caption) {
+      var frag = document.createDocumentFragment();
+      var hasCaptions = false;
+      slides.forEach(function (slide, idx) {
+        var figcap = slide.querySelector("figcaption");
+        var text = figcap ? figcap.textContent : "";
+        if (text) hasCaptions = true;
+        var span = document.createElement("span");
+        span.className = "slider-caption-item" + (idx === 0 ? " is-active" : "");
+        if (idx !== 0) {
+          span.setAttribute("aria-hidden", "true");
+        }
+        span.textContent = text;
+        captionItems.push(span);
+        frag.appendChild(span);
+      });
+      if (hasCaptions) {
+        caption.textContent = "";
+        caption.classList.add("is-stacked");
+        caption.appendChild(frag);
+      } else {
+        captionItems = [];
+      }
+    }
+
+    function prefersReducedMotion() {
+      return Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    }
+
+    function slideOffset(index) {
+      return slides[index].offsetLeft - slides[0].offsetLeft;
+    }
+
+    function nearestSlideIndex() {
+      var width = track.clientWidth;
+      if (!width) return current;
+      var idx = Math.round(track.scrollLeft / width);
+      return Math.max(0, Math.min(slides.length - 1, idx));
+    }
+
+    function clearScrollTarget() {
+      scrollTarget = null;
+      if (scrollSettleTimer !== null) {
+        clearTimeout(scrollSettleTimer);
+        scrollSettleTimer = null;
+      }
+    }
+
+    function finishProgrammaticScroll() {
+      if (scrollTarget === null) return;
+      clearScrollTarget();
+      var idx = nearestSlideIndex();
+      if (idx !== current) {
+        setActive(idx);
+      }
+    }
 
     function setActive(index) {
       current = (index + slides.length) % slides.length;
@@ -25,7 +84,17 @@
           dot.removeAttribute("aria-current");
         }
       });
-      if (caption && slides[current]) {
+      if (captionItems.length) {
+        captionItems.forEach(function (item, i) {
+          var active = i === current;
+          item.classList.toggle("is-active", active);
+          if (active) {
+            item.removeAttribute("aria-hidden");
+          } else {
+            item.setAttribute("aria-hidden", "true");
+          }
+        });
+      } else if (caption && slides[current]) {
         var figcap = slides[current].querySelector("figcaption");
         if (figcap) {
           caption.textContent = figcap.textContent;
@@ -35,14 +104,24 @@
 
     function goTo(index, instant) {
       var targetIndex = (index + slides.length) % slides.length;
+      var targetLeft = slideOffset(targetIndex);
       setActive(targetIndex);
-      if (instant || reducedMotion) {
-        track.scrollLeft = targetIndex * track.clientWidth;
+      clearScrollTarget();
+
+      if (Math.abs(track.scrollLeft - targetLeft) <= 1) {
+        return;
+      }
+
+      scrollTarget = targetIndex;
+      if (instant || prefersReducedMotion()) {
+        track.scrollLeft = targetLeft;
+        scrollSettleTimer = setTimeout(finishProgrammaticScroll, 100);
       } else {
         track.scrollTo({
-          left: targetIndex * track.clientWidth,
+          left: targetLeft,
           behavior: "smooth"
         });
+        scrollSettleTimer = setTimeout(finishProgrammaticScroll, 900);
       }
     }
 
@@ -70,13 +149,32 @@
       });
     });
 
+    track.addEventListener("wheel", clearScrollTarget, { passive: true });
+    track.addEventListener("touchstart", clearScrollTarget, { passive: true });
+    track.addEventListener("pointerdown", clearScrollTarget, { passive: true });
+
     track.addEventListener("scroll", function () {
       if (!track.clientWidth) return;
-      var idx = Math.round(track.scrollLeft / track.clientWidth);
-      if (idx >= 0 && idx < slides.length && idx !== current) {
+      if (scrollTarget !== null) {
+        if (Math.abs(track.scrollLeft - slideOffset(scrollTarget)) <= 2) {
+          clearScrollTarget();
+        } else {
+          if (scrollSettleTimer !== null) {
+            clearTimeout(scrollSettleTimer);
+          }
+          scrollSettleTimer = setTimeout(finishProgrammaticScroll, 150);
+        }
+        return;
+      }
+      var idx = nearestSlideIndex();
+      if (idx !== current) {
         setActive(idx);
       }
     }, { passive: true });
+
+    if ("onscrollend" in window) {
+      track.addEventListener("scrollend", finishProgrammaticScroll, { passive: true });
+    }
 
     slider.addEventListener("keydown", function (e) {
       if (e.key === "ArrowLeft") {

@@ -180,13 +180,22 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
+  <header class="nav" data-nav>
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Bigfoot OS home">
         <img src="assets/img/logo.svg" alt="" width="28" height="28">
         <span>Bigfoot <em>OS</em></span>
       </a>
-      <nav aria-label="Primary">
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Toggle navigation menu" hidden>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path class="nav-icon-top" d="M4 7h16" />
+          <path class="nav-icon-mid" d="M4 12h16" />
+          <path class="nav-icon-bot" d="M4 17h16" />
+        </svg>
+      </button>
+      <nav id="primary-nav" aria-label="Primary">
         <a href="#apps">Apps</a>
         <a href="#features">Features</a>
         <a href="#concept">Concept</a>

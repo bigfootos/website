@@ -2,6 +2,53 @@
 (function () {
   "use strict";
 
+  var navHeader = document.querySelector("[data-nav]");
+  var navToggle = navHeader ? navHeader.querySelector("[data-nav-toggle]") : null;
+  var primaryNav = navHeader ? navHeader.querySelector("nav") : null;
+
+  if (navHeader && navToggle && primaryNav) {
+    navHeader.classList.add("has-menu");
+    navToggle.hidden = false;
+
+    function setMenuOpen(open) {
+      navHeader.classList.toggle("is-open", open);
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+
+    navToggle.addEventListener("click", function () {
+      setMenuOpen(!navHeader.classList.contains("is-open"));
+    });
+
+    primaryNav.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        setMenuOpen(false);
+      });
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && navHeader.classList.contains("is-open")) {
+        setMenuOpen(false);
+        navToggle.focus();
+      }
+    });
+
+    document.addEventListener("click", function (e) {
+      if (navHeader.classList.contains("is-open") && !navHeader.contains(e.target)) {
+        setMenuOpen(false);
+      }
+    });
+
+    if (window.matchMedia) {
+      var desktopQuery = window.matchMedia("(min-width: 961px)");
+      var onMediaChange = function (e) {
+        if (e.matches) setMenuOpen(false);
+      };
+      if (desktopQuery.addEventListener) {
+        desktopQuery.addEventListener("change", onMediaChange);
+      }
+    }
+  }
+
   document.querySelectorAll("[data-slider]").forEach(function (slider) {
     var track = slider.querySelector("[data-slider-track]");
     var slides = slider.querySelectorAll("[data-slide]");
